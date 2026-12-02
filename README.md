@@ -53,6 +53,7 @@ Alongside consulting, I build and maintain my own applications. **Voltura Air is
 
 | Project | What it does |
 | :--- | :--- |
+| [Voltura Swim](https://github.com/voltura/voltura-swim) | A free, installable web app to find swimming pools across Sweden, check public opening hours, and plan a swim. [Open app](https://swim.voltura.se/) |
 | [Voltura Vault](https://github.com/voltura/voltura-vault) | A self-hosted password manager with on-device encryption and Bitwarden import. Public alpha. |
 | [Voltura Reel Player](https://github.com/voltura/voltura-reels) | A Chrome extension for fullscreen Facebook Reels with speed controls, looping, and zoom. [Website](https://reels.voltura.se/) · [Video demo](https://youtu.be/zZZpDCErexY) |
 | [Voltura Markdown](https://github.com/voltura/voltura-markdown) | A compact Windows Markdown reader and editor with live preview. |
