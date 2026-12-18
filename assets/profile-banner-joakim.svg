@@ -21,7 +21,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded, 
+fonts, including any derivative works, can be bundled, embedded,
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
@@ -100,7 +100,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     text { font-family:Instrument,Arial,Helvetica,sans-serif }
   </style>
   <defs>
-    
+
     <!-- Follow the silhouette in the original 1080 x 1620 photograph. -->
     <clipPath id="portrait-outline" clipPathUnits="objectBoundingBox">
       <path transform="scale(.000925926 .000617284)" d="
@@ -145,7 +145,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <filter id="bloom" x="-10%" y="-20%" width="120%" height="140%">
       <feGaussianBlur stdDeviation="11"/>
     </filter>
-    
+
     <g id="crest" fill="none" stroke="url(#filament)" stroke-width="1.1">
     <path d="M-80 884C155 828 305 997 500 822 636 700 741 354 970 404 1138 441 1255 550 1382 281 1465 105 1540 -60 1640 -64" stroke="#00eaff" stroke-width="13" opacity=".48" filter="url(#bloom)"/>
     <path opacity="0.90" d="M-80 884C155 828 305 997 500 822 636 700 741 354 970 404 1138 441 1255 550 1382 281 1465 105 1540 -60 1640 -64"/>
@@ -234,7 +234,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <path opacity="0.30" d="M-80 876C210 744 361 847 493 944 754 1136 841 694 970 569 1105 439 1241 237 1395 188 1502 154 1560 -28 1640 -75"/>
     <path d="M-80 930C204 903 115 724 427 748 692 768 612 665 857 654 1134 641 1267 437 1460 373 1520 353 1560 349 1640 381" stroke="url(#filament-edge)" stroke-width="2.3"/>
   </g>
-    
+
 <!-- Devicon v2.17.0, monochrome presentation
 The MIT License (MIT)
 

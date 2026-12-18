@@ -2,7 +2,7 @@
 
 All assets are stored in this repository, without third-party badge services, tracking images, or generated application screenshots.
 
-- `assets/profile-banner.svg` uses the portrait, wordmark, Instrument Sans, technology marks and ribbon artwork from the Voltura AB website. The SVG embeds its resources and license notices.
+- `assets/profile-banner-joakim.svg` uses the portrait, wordmark, Instrument Sans, technology marks and ribbon artwork from the Voltura AB website. The SVG embeds its resources and license notices.
 - `assets/*-card.jpg` frames the original product images listed below with the site ribbons.
 
 To regenerate from the repository root with Node 24, run `node scripts/render-profile.mjs ../voltura-se-site`. Add `--gallery` to export the product tiles with Playwright and Chrome installed.

@@ -8,7 +8,7 @@ const site = resolve(process.argv[2] || "../voltura-se-site", "site");
 const read = (file) => readFile(resolve(site, file), "utf8");
 const embed = async (file, type) =>
   "data:" + type + ";base64," + (await readFile(resolve(site, file))).toString("base64");
-const save = (name, data) => writeFile(resolve(here, name), data.trim() + "\n");
+const save = (name, data) => writeFile(resolve(here, name), data.trim().replace(/[ \t]+$/gm, "") + "\n");
 const escape = (s) => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 const { ribbons } = await import(pathToFileURL(resolve(site, "ribbon.js")));
 const content = JSON.parse(await read("content.json"));
@@ -36,7 +36,7 @@ const star = (x, y, delay) => `<use xlink:href="#spark" transform="translate(${x
   <animate attributeName="opacity" values=".4;1;.4" dur="5s" begin="-${delay}s" repeatCount="indefinite"/>
 </use>`;
 await save(
-  "profile-banner.svg",
+  "profile-banner-joakim.svg",
   `
 <svg ${xmlns} viewBox="0 0 1200 664" width="1200" height="664" role="img" aria-labelledby="name role">
   <title id="name">${escape(content.name)} · Voltura AB</title>

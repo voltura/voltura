@@ -1,5 +1,5 @@
 <a href="https://voltura.se/">
-  <img src="assets/profile-banner.svg?v=2" alt="Joakim Skoglund — senior full stack developer. C# / .NET · React / TypeScript. Voltura AB, Stockholm." width="1200">
+  <img src="assets/profile-banner-joakim.svg" alt="Joakim Skoglund — senior full stack developer. C# / .NET · React / TypeScript. Voltura AB, Stockholm." width="1200">
 </a>
 
 **Available for assignments** &nbsp; · &nbsp; [Email me](mailto:joakim@voltura.se) &nbsp; · &nbsp; [CV & experience](https://voltura.se/#cv) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/joakim-voltura/)
