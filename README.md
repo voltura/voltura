@@ -51,7 +51,7 @@ My flagship project, **[Voltura Air](https://air.voltura.se/)**, connects a Wind
 
 | Project | What it does |
 | :--- | :--- |
-| [Voltura Swim](https://github.com/voltura/voltura-swim) | Find pools, day spas and saunas across Sweden, Norway, Denmark, Iceland and Finland, including the Åland Islands. Check public swim times in this free, installable web app. [Open app](https://swim.voltura.se/) |
+| [Voltura Swim](https://github.com/voltura/voltura-swim) | Explore over 2,000 places across the Nordics, including Åland: swimming pools, outdoor baths, day spas, Finnish saunas and natural hot springs in Iceland. Compare places, check opening hours and plan your visit. [Open app](https://swim.voltura.se/) |
 | [Voltura Vault](https://github.com/voltura/voltura-vault) | A self-hosted password manager with on-device encryption and Bitwarden import. Public alpha. |
 | [Voltura Reel Player](https://github.com/voltura/voltura-reels) | A Chrome extension for fullscreen Facebook Reels with speed controls, looping, and zoom. [Website](https://reels.voltura.se/) · [Video demo](https://youtu.be/zZZpDCErexY) |
 | [Voltura Markdown](https://github.com/voltura/voltura-markdown) | A compact Windows Markdown reader and editor with live preview. |
